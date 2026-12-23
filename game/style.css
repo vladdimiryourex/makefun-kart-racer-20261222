@@ -1,0 +1,35 @@
+/* Neon Nectar GP page shell: dark studio backdrop, centred 1280x720 stage. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(1200px 700px at 50% 18%, #261447 0%, #0d0221 58%, #050110 100%);
+  color: #f1fa8c;
+  font-family: "Arial Black", Arial, sans-serif;
+  min-height: 100vh;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 10px 8px;
+}
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  border: 3px solid rgba(255, 228, 94, 0.55);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 42px rgba(255, 46, 136, 0.28);
+  background: #0d0221;
+}
+#help {
+  max-width: 1280px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 10px 6px 14px;
+}
